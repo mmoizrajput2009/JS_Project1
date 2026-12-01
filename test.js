@@ -654,3 +654,40 @@ const players = [
     { name: "Bilal", goals: 1, assists: 3 },
     { name: "Ahmed", goals: 3, assists: 2 }
 ];
+
+let totalGoals = 0;
+let totalAssists = 0;
+
+let highestGoals = players[0].goals;
+let highestGoalsPlayer = players[0].name;
+
+let highestAssists = players[0].assists;
+let highestAssistsPlayer = players[0].name;
+
+
+for (let i = 0; i < players.length; i++) {
+    totalGoals = totalGoals + players[i].goals
+    totalAssists = totalAssists + players[i].assists
+
+    if (players[i].goals > highestGoals) {
+        highestGoals = players[i].goals;
+        highestGoalsPlayer = players[i].name;
+    }
+
+    if (players[i].assists > highestAssists) {
+        highestAssists = players[i].assists;
+        highestAssistsPlayer = players[i].name;
+    }
+
+
+    
+};
+
+console.log("Total Goals : ", totalGoals);
+console.log("Total Assists : ", totalAssists);
+
+console.log("Highest Goals : ", highestGoals);
+console.log("Top Scorer : ", highestGoalsPlayer);
+
+console.log("Highest Assists : ", highestAssists);
+console.log("Top Assists Player : ", highestAssistsPlayer);
