@@ -680,7 +680,7 @@ for (let i = 0; i < players.length; i++) {
     }
 
 
-    
+
 };
 
 console.log("Total Goals : ", totalGoals);
