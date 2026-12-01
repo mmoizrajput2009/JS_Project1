@@ -679,7 +679,7 @@ for (let i = 0; i < players.length; i++) {
         highestAssistsPlayer = players[i].name;
     }
 
-
+    console.log(players[i].name + " | Goals: " + players[i].goals + " | Assists: " + players[i].assists);
 
 };
 
